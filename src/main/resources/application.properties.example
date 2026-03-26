@@ -1,0 +1,11 @@
+# Remplacez les valeurs ci-dessous par vos accès locaux
+
+spring.application.name=LE_NOM_DE_VOTRE_BASE_DE_DONNEES
+
+spring.datasource.url=jdbc:mysql://localhost:3306/NOM_DE_VOTRE_BD
+spring.datasource.username=VOTRE_UTILISATEUR
+spring.datasource.password=VOTRE_MOT_DE_PASSE
+
+spring.jpa.hibernate.ddl-auto=update
+spring.datasource.driver-class-name = com.mysql.cj.jdbc.Driver
+
